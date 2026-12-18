@@ -1,0 +1,1 @@
+<?php $_GET['entity']='kendaraan'; require __DIR__.'/crud.php'; ?>

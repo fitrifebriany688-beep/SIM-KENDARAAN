@@ -1,0 +1,1 @@
+<?php $_GET['entity']='pns'; require __DIR__.'/crud.php'; ?>

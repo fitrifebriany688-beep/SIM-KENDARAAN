@@ -1,0 +1,1 @@
+document.querySelectorAll('[data-confirm]').forEach(el=>el.addEventListener('click',e=>{if(!confirm('Yakin ingin menghapus data ini?'))e.preventDefault()}));
